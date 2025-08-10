@@ -1,0 +1,8 @@
+# Build dir;
+dist/
+
+# Node.js dependencies;
+node_modules/
+
+# TailwindCSS config file;
+tailwind.config.mjs

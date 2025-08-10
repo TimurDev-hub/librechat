@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@layer base {
+    html {
+        scrollbar-width: none;
+    }
+
+    html::-webkit-scrollbar {
+        scrollbar-width: none;
+    }
+}
+
+@layer components {
+    .firstBurgerButtonLine {
+        @apply rotate-45 translate-y-3 sm:translate-y-3.5;
+    }
+
+    .secondBurgerButtonLine {
+        @apply hidden;
+    }
+
+    .thirdBurgerButtonLine {
+        @apply -rotate-45 -translate-y-3 sm:-translate-y-3.5;
+    }
+}

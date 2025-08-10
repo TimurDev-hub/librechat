@@ -1,0 +1,11 @@
+# Logs;
+*.log
+
+# Application enviroment;
+.env
+
+# PHP dependencies;
+vendor/
+
+# Eiko;
+project.eiko.md

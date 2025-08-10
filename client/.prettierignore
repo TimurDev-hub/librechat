@@ -1,0 +1,16 @@
+# Ignore artifacts:
+dist
+build
+coverage
+
+# Ignore all *.html files:
+**/*.html
+
+# Ignore all *.md files:
+**/*.md
+
+# Ignore all static files:
+public
+
+# Ignore all *.mjs files:
+**/*.mjs

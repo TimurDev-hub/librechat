@@ -1,0 +1,33 @@
+{
+    "name": "librechat/server",
+    "description": "REST API backend for Librechat web-app",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TimurDev",
+            "email": "dev.schuchkin.timur@gmail.com",
+            "homepage": "https://github.com/TimurDev-hub",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.4.0",
+        "leafs/leaf": "^4.2",
+        "leafs/db": "^4.0",
+        "leafs/cors": "^1.2",
+        "leafs/cookie": "^4.0",
+        "leafs/auth": "^4.2",
+        "leafs/password": "^1.0",
+        "vlucas/phpdotenv": "^5.6",
+        "firebase/php-jwt": "^6.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "Core\\": "src/core/",
+            "Modules\\": "src/modules/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
